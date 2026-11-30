@@ -6,7 +6,7 @@ ZeroStress runs the target inside a disposable Firecracker micro-VM, drives a re
 
 Built for the [Vultr: Agent Rush](https://lablab.ai/ai-hackathons/vultr-hackathon/) hackathon, Track 1 ("Blast Radius Zero"), Pattern B: goal → plan → a real browser in a sandbox → a vision-capable model reviews what it saw → a human approves anything risky.
 
-Live at **[zerostress.space](https://zerostress.space)**.
+
 
 ## What you get
 
